@@ -4,10 +4,11 @@
 
 웹페이지: https://kimjindol2025.github.io/bigwash-blog-posts/
 
-전체 글 149편
+전체 글 150편
 
 | 날짜 | 제목 | 그림 | 링크 |
 |---|---|---|---|
+| 2026-12-06 | 전기차 배터리 구독 내년 1월 시범, 국산 전기차 2000대 차값에서 배터리 빼면 무엇이 달라질까 | 3장 | [글 보기](https://kimjindol2025.github.io/bigwash-blog-posts/p/2026-12-06-ev-battery-subscription-lease-2027jan-2000-domestic-ev.html) · [원문](posts/2026-12-06-ev-battery-subscription-lease-2027jan-2000-domestic-ev.txt) |
 | 2026-11-30 | 제설제 염화칼슘 묻은 차, 하부세차는 한 달에 한 번이고 물만 적시면 더 나쁩니다 | 3장 | [글 보기](https://kimjindol2025.github.io/bigwash-blog-posts/p/2026-11-30-winter-road-salt-calcium-chloride-underbody-wash-manual.html) · [원문](posts/2026-11-30-winter-road-salt-calcium-chloride-underbody-wash-manual.txt) |
 | 2026-11-25 | 홈플러스 피해 소상공인 정책자금 금리 연 2.5% 고정, 기존 대출자도 적용되고 신청 전 확인할 점 | 3장 | [글 보기](https://kimjindol2025.github.io/bigwash-blog-posts/p/2026-11-25-homeplus-smb-policy-loan-fixed-2-5pct-existing-borrower.html) · [원문](posts/2026-11-25-homeplus-smb-policy-loan-fixed-2-5pct-existing-borrower.txt) |
 | 2026-11-25 | 국민비서 알림 19종 추가, 개인통관고유부호 만료와 시민안전보험까지 앱으로 미리 받는 법 | 3장 | [글 보기](https://kimjindol2025.github.io/bigwash-blog-posts/p/2026-11-25-gov-secretary-alert-19-new-customs-code-expiry-civil-safety-insurance.html) · [원문](posts/2026-11-25-gov-secretary-alert-19-new-customs-code-expiry-civil-safety-insurance.txt) |
