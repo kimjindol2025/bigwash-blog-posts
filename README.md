@@ -4,10 +4,11 @@
 
 웹페이지: https://kimjindol2025.github.io/bigwash-blog-posts/
 
-전체 글 151편
+전체 글 152편
 
 | 날짜 | 제목 | 그림 | 링크 |
 |---|---|---|---|
+| 2026-12-12 | 포터2 일렉트릭 봉고3 EV 조향장치 리콜, 내 차 해당될까 | 3장 | [글 보기](https://kimjindol2025.github.io/bigwash-blog-posts/p/2026-12-12-porter2-bongo3-ev-mdps-recall-30906-21822.html) · [원문](posts/2026-12-12-porter2-bongo3-ev-mdps-recall-30906-21822.txt) |
 | 2026-12-07 | 내년 상생배달앱 1240억 투입, 배달 수수료 무엇이 달라지나 | 3장 | [글 보기](https://kimjindol2025.github.io/bigwash-blog-posts/p/2026-12-07-sangsaeng-delivery-app-1240-public-app-12-pick-2-3.html) · [원문](posts/2026-12-07-sangsaeng-delivery-app-1240-public-app-12-pick-2-3.txt) |
 | 2026-12-06 | 전기차 배터리 구독 내년 1월 시범, 국산 전기차 2000대 차값에서 배터리 빼면 무엇이 달라질까 | 3장 | [글 보기](https://kimjindol2025.github.io/bigwash-blog-posts/p/2026-12-06-ev-battery-subscription-lease-2027jan-2000-domestic-ev.html) · [원문](posts/2026-12-06-ev-battery-subscription-lease-2027jan-2000-domestic-ev.txt) |
 | 2026-11-30 | 제설제 염화칼슘 묻은 차, 하부세차는 한 달에 한 번이고 물만 적시면 더 나쁩니다 | 3장 | [글 보기](https://kimjindol2025.github.io/bigwash-blog-posts/p/2026-11-30-winter-road-salt-calcium-chloride-underbody-wash-manual.html) · [원문](posts/2026-11-30-winter-road-salt-calcium-chloride-underbody-wash-manual.txt) |
