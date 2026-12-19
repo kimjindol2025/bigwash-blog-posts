@@ -4,10 +4,11 @@
 
 웹페이지: https://kimjindol2025.github.io/bigwash-blog-posts/
 
-전체 글 154편
+전체 글 155편
 
 | 날짜 | 제목 | 그림 | 링크 |
 |---|---|---|---|
+| 2026-12-19 | 소상공인 경영안정 바우처 25만원, 연말 마감과 사용법 | 3장 | [글 보기](https://kimjindol2025.github.io/bigwash-blog-posts/p/2026-12-19-smb-stability-voucher-250k-yearend-deadline.html) · [원문](posts/2026-12-19-smb-stability-voucher-250k-yearend-deadline.txt) |
 | 2026-12-18 | 근로장려금 110만 가구 지급, 통장 확인과 안 들어온 이유 | 3장 | [글 보기](https://kimjindol2025.github.io/bigwash-blog-posts/p/2026-12-18-eitc-h1-110man-5382eok-check-guide.html) · [원문](posts/2026-12-18-eitc-h1-110man-5382eok-check-guide.txt) |
 | 2026-12-13 | 내년 자동차보험료 오를까, 손해율로 본 갱신 전 확인할 점 | 3장 | [글 보기](https://kimjindol2025.github.io/bigwash-blog-posts/p/2026-12-13-car-insurance-2027-loss-ratio-843-8week-rule-renewal.html) · [원문](posts/2026-12-13-car-insurance-2027-loss-ratio-843-8week-rule-renewal.txt) |
 | 2026-12-12 | 포터2 일렉트릭 봉고3 EV 조향장치 리콜, 내 차 해당될까 | 3장 | [글 보기](https://kimjindol2025.github.io/bigwash-blog-posts/p/2026-12-12-porter2-bongo3-ev-mdps-recall-30906-21822.html) · [원문](posts/2026-12-12-porter2-bongo3-ev-mdps-recall-30906-21822.txt) |
